@@ -1,4 +1,4 @@
-# El Aprendiz Eléctrico · Portada oficial
+# El Aprendiz Eléctrico Academy — EAE · Portada oficial
 
 Página principal de **El Aprendiz Eléctrico** (`https://elaprendizelectrico.com/`), publicada con GitHub Pages (gratis, $0/mes).
 
