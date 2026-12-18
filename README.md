@@ -11,4 +11,14 @@ Página principal de **El Aprendiz Eléctrico** (`https://elaprendizelectrico.co
 En la sección `#redes` hay cuatro elementos `<li data-red="youtube|tiktok|instagram|facebook">` sin enlace (marcados «Próximamente»). Cuando existan los enlaces reales, cambia cada `<li>` por `<li><a href="URL_REAL" target="_blank" rel="noopener">…</a></li>` y quita la etiqueta «Próximamente».
 
 ## Dominio propio
-Todavía **no** hay archivo `CNAME`: primero se publica en `https://llave1.github.io/elaprendizelectrico/`. Cuando el DNS del dominio raíz apunte a GitHub Pages, se agrega `CNAME` con `elaprendizelectrico.com`.
+`CNAME` contiene `elaprendizelectrico.com`: la portada se publica en `https://elaprendizelectrico.com/`.
+
+## Idioma
+La portada y las páginas legales tienen un selector **EN / ES** en la barra superior. El idioma predeterminado es inglés; la preferencia se guarda en `localStorage` (`eae_lang`) y también se puede elegir con `?lang=es` o `?lang=en`. Los textos de ambos idiomas están en el mismo HTML dentro de `<span data-l="en">` / `<span data-l="es">`.
+
+## Páginas legales y SEO
+- `privacy.html`: Privacy Policy / Política de Privacidad (EN/ES).
+- `terms.html`: Terms & Conditions / Términos y Condiciones (EN/ES).
+- `robots.txt` y `sitemap.xml`: SEO básico.
+- `index.html` incluye datos estructurados Schema.org (`EducationalOrganization`).
+- `fotos/cara_instructor.png`: foto del instructor en la sección «Sobre el instructor».

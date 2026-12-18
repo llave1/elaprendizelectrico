@@ -1,26 +1,30 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="only light">
 <title>El Aprendiz Eléctrico Academy — EAE</title>
-<meta name="description" content="Aprende el oficio de electricista en español: trabajo eléctrico real, fundamentos del NEC y doblado de conduit EMT. 9 módulos prácticos, 15 videos guiados, simulador de doblado EMT y certificado oficial verificable con QR.">
+<script>
+(function(){var l='en';try{var q=(new URLSearchParams(location.search).get('lang')||'').toLowerCase();if(q==='es'||q==='en'){l=q;try{localStorage.setItem('eae_lang',l)}catch(e){}}else{var s=localStorage.getItem('eae_lang');if(s==='es'||s==='en')l=s;}}catch(e){}document.documentElement.lang=l;})();
+</script>
+<meta name="description" content="Learn the electrician trade in Spanish: real electrical work, NEC fundamentals and EMT conduit bending. 9 practical modules, 15 guided videos, an EMT bending simulator and an official certificate verifiable by QR code.">
 <link rel="canonical" href="https://elaprendizelectrico.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="El Aprendiz Eléctrico Academy — EAE">
 <meta property="og:title" content="El Aprendiz Eléctrico Academy — EAE">
-<meta property="og:description" content="Aprende el oficio de electricista en español: trabajo eléctrico real, fundamentos del NEC y doblado de conduit EMT. 9 módulos prácticos, simulador de doblado EMT y certificado oficial verificable con QR.">
+<meta property="og:description" content="Learn the electrician trade in Spanish: real electrical work, NEC fundamentals and EMT conduit bending. 9 practical modules, 15 guided videos, an EMT bending simulator and an official certificate verifiable by QR code.">
 <meta property="og:url" content="https://elaprendizelectrico.com/">
 <meta property="og:image" content="https://elaprendizelectrico.com/portada.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Logo de la Academia EAE, El Aprendiz Eléctrico, sobre un data center">
-<meta property="og:locale" content="es_US">
+<meta property="og:image:alt" content="EAE Academy logo, El Aprendiz Eléctrico, over a data center">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="El Aprendiz Eléctrico Academy — EAE">
-<meta name="twitter:description" content="Aprende el oficio de electricista en español: trabajo eléctrico real, fundamentos del NEC y doblado de conduit EMT.">
+<meta name="twitter:description" content="Learn the electrician trade in Spanish: real electrical work, NEC fundamentals and EMT conduit bending. 9 practical modules, 15 guided videos, an EMT bending simulator and an official certificate verifiable by QR code.">
 <meta name="twitter:image" content="https://elaprendizelectrico.com/portada.jpg">
 <meta name="theme-color" content="#0f172a">
 <link rel="icon" type="image/png" sizes="192x192" href="icono-192.png">
@@ -30,6 +34,32 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="fotos/portada-eae2.webp" type="image/webp" fetchpriority="high">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "EducationalOrganization",
+ "name": "El Aprendiz Eléctrico Academy — EAE",
+ "alternateName": "Academia EAE",
+ "url": "https://elaprendizelectrico.com/",
+ "logo": "https://elaprendizelectrico.com/icono-512.png",
+ "image": "https://elaprendizelectrico.com/portada.jpg",
+ "email": "hola@elaprendizelectrico.com",
+ "telephone": "+1-704-274-0016",
+ "address": {
+  "@type": "PostalAddress",
+  "addressLocality": "Charlotte",
+  "addressRegion": "NC",
+  "addressCountry": "US"
+ },
+ "founder": {
+  "@type": "Person",
+  "name": "Jesús Moreno"
+ },
+ "sameAs": [
+  "https://academia.elaprendizelectrico.com/"
+ ]
+}
+</script>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1020);--ink:light-dark(#0f172a,#eef2f7);--mut:light-dark(#475569,#9fb0c8);--nav:#0f172a;--y:#facc15;--card:light-dark(#ffffff,#131b2e);--shc:light-dark(rgba(15,23,42,.07),transparent);--shc2:light-dark(rgba(15,23,42,.05),transparent);--line:light-dark(#e2e8f0,#24314d);--ok:light-dark(#15803d,#4ade80);--soft:light-dark(#f1f5f9,#1e293b);--txt2:light-dark(#334155,#cbd5e1)}
 *{box-sizing:border-box;min-width:0}
@@ -136,19 +166,73 @@ footer small{color:#94a3b8;font-size:12px;letter-spacing:1px;font-weight:700}
 footer p{color:#94a3b8;font-size:13px;margin:0}
 footer .fr{display:flex;flex-wrap:wrap;gap:6px 18px;color:#cbd5e1;font-size:13px}
 footer a{color:#cbd5e1}
+/* Selector de idioma EN / ES */
+.langsw{display:inline-flex;flex:none;border:1.5px solid #64748b;border-radius:999px;padding:2px;gap:2px;background:#0b1222}
+.langsw button{font:800 13px Montserrat,sans-serif;letter-spacing:.5px;min-width:38px;min-height:34px;padding:4px 9px;border:0;border-radius:999px;background:transparent;color:#cbd5e1;cursor:pointer}
+.langsw button[aria-pressed="true"]{background:#facc15;color:#0f172a}
+.langsw button:focus-visible{outline:3px solid #3b82f6;outline-offset:2px}
+html[lang="en"] [data-l="es"],html[lang="es"] [data-l="en"]{display:none!important}
+header.top .btn{flex:none}
+@media(max-width:420px){header.top{gap:8px}header.top a.brand{font-size:14px}header.top .bae{display:none}}
+@media(max-width:340px){header.top a.brand span{font-size:12px}}
+
+/* Sobre el instructor */
+.about{display:grid;gap:16px;margin-top:18px}
+.story p{font-size:16px;color:var(--txt2)}
+.story p.lead{font-size:18px;color:var(--ink);font-weight:600}
+.vals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;margin-top:6px}
+.vals div{background:var(--soft);border:1px solid var(--line);border-left:5px solid var(--y);border-radius:12px;padding:10px 12px}
+.vals b{display:block;font-size:15px}
+.vals small{color:var(--mut);font-size:13px}
+.icard{background:var(--nav);color:#fff;border-radius:16px;padding:20px;border:1px solid #1e293b;box-shadow:0 8px 24px rgba(15,23,42,.18);align-self:start}
+.icard .ihead{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.icard .iav{width:64px;height:64px;flex:none;border-radius:50%;object-fit:cover;border:3px solid var(--y);background:#1e293b}
+.icard small.rl{display:block;color:#facc15;font-size:11px;letter-spacing:1.5px;font-weight:800;text-transform:uppercase}
+.icard b.nm{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:26px;letter-spacing:.4px;line-height:1.1}
+.icard .cl{display:grid;gap:8px}
+.icard .cl a,.icard .cl span.loc{display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 12px;border-radius:12px;background:#131b2e;border:1px solid #24314d;color:#f8fafc;text-decoration:none;font-weight:700;font-size:15px;overflow-wrap:anywhere}
+.icard .cl a:hover{border-color:var(--y)}
+.icard .cl i{font-style:normal;flex:none;width:24px;text-align:center}
+@media(min-width:860px){.about{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px;align-items:start}}
+
+/* Preguntas frecuentes */
+.faq{display:grid;gap:10px;margin-top:16px;max-width:860px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 1px 2px var(--shc),0 4px 14px var(--shc2);overflow:hidden}
+.faq details[open]{border-color:var(--y)}
+.faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;font-weight:700;font-size:16px;min-height:52px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:30px;height:30px;border-radius:8px;display:grid;place-items:center;background:var(--nav);color:var(--y);font:800 20px Montserrat,sans-serif;line-height:1}
+.faq details[open] summary::after{content:"\2212"}
+.faq summary:focus-visible{outline:3px solid #3b82f6;outline-offset:-3px}
+.faq .fa{padding:0 16px 14px;color:var(--txt2);font-size:15px}
+.faq .fa p{margin:.2em 0 .6em}
+.faq .fa a{font-weight:700;text-decoration:underline;text-decoration-color:var(--y);text-underline-offset:3px}
+
+/* Pie de página ampliado */
+footer .fl{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;font-weight:700}
+footer .fl a{color:#f8fafc;text-decoration:none;border-bottom:1px solid rgba(250,204,21,.5);padding-bottom:1px}
+footer .fl a:hover{color:var(--y);border-bottom-color:var(--y)}
+footer .fc{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px}
+footer .fc a{color:#facc15;font-weight:700;text-decoration:none}
+footer .fc span{color:#cbd5e1}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
-</head>
+
 <body>
-<a class="skip" href="#contenido">Saltar al contenido</a>
+<a class="skip" href="#contenido"><span data-l="en">Skip to content</span><span data-l="es">Saltar al contenido</span></a>
 <header class="top">
   <a class="brand" href="#inicio"><svg class="bolt" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#facc15"/><path d="M18 4 8 18h7l-2 10 11-15h-7z" fill="#0f172a"/></svg><span>El Aprendiz Eléctrico <small class="bae">Academy · EAE</small></span></a>
-  <nav aria-label="Secciones">
-    <a href="#programa">El programa</a>
-    <a href="#accesos">Accesos</a>
-    <a href="#redes">Redes</a>
+  <nav aria-label="Sections">
+    <a href="#programa"><span data-l="en">The program</span><span data-l="es">El programa</span></a>
+    <a href="#instructor"><span data-l="en">Instructor</span><span data-l="es">Instructor</span></a>
+    <a href="#faq"><span data-l="en">FAQ</span><span data-l="es">Preguntas</span></a>
+    <a href="#accesos"><span data-l="en">Access</span><span data-l="es">Accesos</span></a>
   </nav>
-  <a class="btn pri" href="https://academia.elaprendizelectrico.com/">Academia</a>
+  <div class="langsw" role="group" aria-label="Language / Idioma">
+    <button type="button" data-setlang="en" lang="en" aria-pressed="true" title="English">EN</button>
+    <button type="button" data-setlang="es" lang="es" aria-pressed="false" title="Español">ES</button>
+  </div>
+  <a class="btn pri" href="https://academia.elaprendizelectrico.com/"><span data-l="en">Academy</span><span data-l="es">Academia</span></a>
 </header>
 
 <main id="contenido">
@@ -156,12 +240,12 @@ footer a{color:#cbd5e1}
 <section class="band dark hero" id="inicio">
   <div class="wrap">
     <div>
-      <p class="kick">Formación en español para ayudantes de electricista</p>
+      <p class="kick"><span data-l="en">Training in Spanish for electrician helpers</span><span data-l="es">Formación en español para ayudantes de electricista</span></p>
       <h1 aria-label="El Aprendiz Eléctrico Academy — EAE"><span class="l1" aria-hidden="true">El Aprendiz</span> <span class="l2" aria-hidden="true">Eléctrico</span><small class="hae" aria-hidden="true"><span>Academy</span> <span class="dash">—</span> <span class="eae">EAE</span></small></h1>
-      <p class="sub">Bienvenido. Si trabajas o quieres trabajar como ayudante de electricista en Estados Unidos, aquí aprendes el oficio de verdad: el trabajo eléctrico en la obra, los fundamentos del NEC y el doblado de conduit EMT, paso a paso y en tu idioma.</p>
+      <p class="sub"><span data-l="en">Welcome. If you work or want to work as an electrician helper in the United States, here you learn the trade for real: electrical work on the job site, the fundamentals of the NEC, and EMT conduit bending, step by step and in Spanish.</span><span data-l="es">Bienvenido. Si trabajas o quieres trabajar como ayudante de electricista en Estados Unidos, aquí aprendes el oficio de verdad: el trabajo eléctrico en la obra, los fundamentos del NEC y el doblado de conduit EMT, paso a paso y en tu idioma.</span></p>
       <div class="ctas">
-        <a class="btn pri" href="https://academia.elaprendizelectrico.com/">Entrar a la Academia EAE<small>9 módulos desde tu teléfono</small></a>
-        <a class="btn sec" href="https://verify.elaprendizelectrico.com/">Verificar un Certificado QR<small>Comprueba si un certificado es auténtico</small></a>
+        <a class="btn pri" href="https://academia.elaprendizelectrico.com/"><span data-l="en">Enter EAE Academy</span><span data-l="es">Entrar a la Academia EAE</span><small><span data-l="en">9 modules from your phone</span><span data-l="es">9 módulos desde tu teléfono</span></small></a>
+        <a class="btn sec" href="https://verify.elaprendizelectrico.com/"><span data-l="en">Verify a QR Certificate</span><span data-l="es">Verificar un Certificado QR</span><small><span data-l="en">Check whether a certificate is authentic</span><span data-l="es">Comprueba si un certificado es auténtico</span></small></a>
       </div>
     </div>
     <img class="art" src="fotos/portada-eae2.webp" width="2172" height="724" alt="Logo de la Academia EAE, El Aprendiz Eléctrico, sobre un data center con tubería EMT doblada" decoding="async" fetchpriority="high">
@@ -171,31 +255,79 @@ footer a{color:#cbd5e1}
 <!-- PROGRAMA -->
 <section class="band" id="programa">
   <div class="wrap">
-    <p class="rutak">⚡ LO QUE ENCUENTRAS AQUÍ</p>
-    <h2 class="rutah">Un programa práctico, <span>de cero a la obra</span></h2>
-    <p class="rutas">Todo lo que ves abajo forma parte de la Academia EAE.</p>
+    <p class="rutak">⚡ <span data-l="en">WHAT YOU'LL FIND HERE</span><span data-l="es">LO QUE ENCUENTRAS AQUÍ</span></p>
+    <h2 class="rutah"><span data-l="en">A practical program, <span>from zero to the job site</span></span><span data-l="es">Un programa práctico, <span>de cero a la obra</span></span></h2>
+    <p class="rutas"><span data-l="en">Everything you see below is part of EAE Academy.</span><span data-l="es">Todo lo que ves abajo forma parte de la Academia EAE.</span></p>
     <div class="grid">
-      <div class="card feat" style="--mc:#38bdf8"><span class="ic" aria-hidden="true">📚</span><div><b>9 módulos prácticos</b><p>De cero al doblado EMT: lectura de cinta, materiales de obra, seguridad Vivo–Muerto–Vivo y NEC.</p></div></div>
-      <div class="card feat" style="--mc:#fb923c"><span class="ic" aria-hidden="true">🎬</span><div><b>15 videos guiados</b><p>Integrados en la videoteca para ver cada doblez explicado paso a paso.</p></div></div>
-      <div class="card feat" style="--mc:#22d3ee"><span class="ic" aria-hidden="true">📐</span><div><b>Simulador interactivo de doblado EMT</b><p>Practica 90°, offsets, saddles y kick, con el contador de la regla de 360° del NEC 358.26.</p></div></div>
-      <div class="card feat" style="--mc:#4ade80"><span class="ic" aria-hidden="true">🤝</span><div><b>Práctica real en vivo</b><p>Virtual en vivo desde cualquier lugar, o presencial solamente en Charlotte, Carolina del Norte.</p></div></div>
-      <div class="card feat" style="--mc:#facc15"><span class="ic" aria-hidden="true">🎓</span><div><b>Certificado oficial en inglés</b><p>Verificable al instante con código QR criptográfico en el Verificador de Certificados.</p></div></div>
+      <div class="card feat" style="--mc:#38bdf8"><span class="ic" aria-hidden="true">📚</span><div><b><span data-l="en">9 practical modules</span><span data-l="es">9 módulos prácticos</span></b><p><span data-l="en">From zero to EMT bending: tape measure reading, job-site materials, Live–Dead–Live safety, and the NEC.</span><span data-l="es">De cero al doblado EMT: lectura de cinta, materiales de obra, seguridad Vivo–Muerto–Vivo y NEC.</span></p></div></div>
+      <div class="card feat" style="--mc:#fb923c"><span class="ic" aria-hidden="true">🎬</span><div><b><span data-l="en">15 guided videos</span><span data-l="es">15 videos guiados</span></b><p><span data-l="en">Built into the video library so you can watch each bend explained step by step.</span><span data-l="es">Integrados en la videoteca para ver cada doblez explicado paso a paso.</span></p></div></div>
+      <div class="card feat" style="--mc:#22d3ee"><span class="ic" aria-hidden="true">📐</span><div><b><span data-l="en">Interactive EMT bending simulator</span><span data-l="es">Simulador interactivo de doblado EMT</span></b><p><span data-l="en">Practice 90°, offsets, saddles, and kicks, with the counter for the NEC 358.26 360° rule.</span><span data-l="es">Practica 90°, offsets, saddles y kick, con el contador de la regla de 360° del NEC 358.26.</span></p></div></div>
+      <div class="card feat" style="--mc:#4ade80"><span class="ic" aria-hidden="true">🤝</span><div><b><span data-l="en">Live hands-on practice</span><span data-l="es">Práctica real en vivo</span></b><p><span data-l="en">Live online from anywhere, or in person only in Charlotte, North Carolina.</span><span data-l="es">Virtual en vivo desde cualquier lugar, o presencial solamente en Charlotte, Carolina del Norte.</span></p></div></div>
+      <div class="card feat" style="--mc:#facc15"><span class="ic" aria-hidden="true">🎓</span><div><b><span data-l="en">Official certificate in English</span><span data-l="es">Certificado oficial en inglés</span></b><p><span data-l="en">Instantly verifiable with a cryptographic QR code in the Certificate Verifier.</span><span data-l="es">Verificable al instante con código QR criptográfico en el Verificador de Certificados.</span></p></div></div>
     </div>
 
     <div class="ruta">
-      <p class="rutak">🗺️ TU RUTA EN LA OBRA</p>
-      <h3 class="rutah" style="font-size:clamp(24px,4vw,32px)">De ayudante nuevo a <span>electricista listo</span></h3>
+      <p class="rutak">🗺️ <span data-l="en">YOUR PATH ON THE JOB SITE</span><span data-l="es">TU RUTA EN LA OBRA</span></p>
+      <h3 class="rutah" style="font-size:clamp(24px,4vw,32px)"><span data-l="en">From new helper to <span>job-ready electrician</span></span><span data-l="es">De ayudante nuevo a <span>electricista listo</span></span></h3>
       <ol>
-        <li><span>Electricidad básica<small>Voltajes, colores, calibres, tubos y conexiones</small></span></li>
-        <li><span>Seguridad y OSHA<small>Peligros, EPP y tu OSHA 10</small></span></li>
-        <li><span>Cinta métrica<small>Lee pulgadas y fracciones</small></span></li>
-        <li><span>Herramientas<small>Nombre, uso y pronunciación</small></span></li>
-        <li><span>Materiales<small>Conectores, cajas, soportes y juegos</small></span></li>
-        <li><span>Videoteca<small>Videos de todos los dobleces</small></span></li>
-        <li><span>Simulador de doblado<small>90°, offsets, saddles, kick, box y rolling offset</small></span></li>
-        <li><span>Examen final<small>30 preguntas e insignia</small></span></li>
-        <li><span>Certificado<small>Tras tu práctica con asesoramiento</small></span></li>
+        <li><span><span data-l="en">Basic electricity</span><span data-l="es">Electricidad básica</span><small><span data-l="en">Voltages, colors, wire gauges, conduit, and connections</span><span data-l="es">Voltajes, colores, calibres, tubos y conexiones</span></small></span></li>
+        <li><span><span data-l="en">Safety and OSHA</span><span data-l="es">Seguridad y OSHA</span><small><span data-l="en">Hazards, PPE, and your OSHA 10</span><span data-l="es">Peligros, EPP y tu OSHA 10</span></small></span></li>
+        <li><span><span data-l="en">Tape measure</span><span data-l="es">Cinta métrica</span><small><span data-l="en">Read inches and fractions</span><span data-l="es">Lee pulgadas y fracciones</span></small></span></li>
+        <li><span><span data-l="en">Tools</span><span data-l="es">Herramientas</span><small><span data-l="en">Name, use, and pronunciation</span><span data-l="es">Nombre, uso y pronunciación</span></small></span></li>
+        <li><span><span data-l="en">Materials</span><span data-l="es">Materiales</span><small><span data-l="en">Connectors, boxes, supports, and kits</span><span data-l="es">Conectores, cajas, soportes y juegos</span></small></span></li>
+        <li><span><span data-l="en">Video library</span><span data-l="es">Videoteca</span><small><span data-l="en">Videos of every bend</span><span data-l="es">Videos de todos los dobleces</span></small></span></li>
+        <li><span><span data-l="en">Bending simulator</span><span data-l="es">Simulador de doblado</span><small>90°, offsets, saddles, kick, box <span data-l="en">and</span><span data-l="es">y</span> rolling offset</small></span></li>
+        <li><span><span data-l="en">Final exam</span><span data-l="es">Examen final</span><small><span data-l="en">30 questions and a badge</span><span data-l="es">30 preguntas e insignia</span></small></span></li>
+        <li><span><span data-l="en">Certificate</span><span data-l="es">Certificado</span><small><span data-l="en">After your guided hands-on practice</span><span data-l="es">Tras tu práctica con asesoramiento</span></small></span></li>
       </ol>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE EL INSTRUCTOR -->
+<section class="band soft" id="instructor">
+  <div class="wrap">
+    <p class="rutak">👷 <span data-l="en">ABOUT THE INSTRUCTOR</span><span data-l="es">SOBRE EL INSTRUCTOR</span></p>
+    <h2 class="rutah"><span data-l="en">How <span>EAE Academy</span> was born</span><span data-l="es">Cómo nació <span>la Academia EAE</span></span></h2>
+    <div class="about">
+      <div class="story">
+        <p class="lead"><span data-l="en">El Aprendiz Eléctrico Academy — EAE started from a simple idea: to help people who want to learn electricity and grow in the trade.</span><span data-l="es">El Aprendiz Eléctrico Academy — EAE nació de una idea sencilla: ayudar a las personas que quieren aprender electricidad y crecer en el oficio.</span></p>
+        <p><span data-l="en">Many people arrive on the job site as helpers eager to learn, but without clear explanations of what is done every day: electrical work, job-site materials, safety, and EMT conduit bending. From Charlotte, North Carolina, Jesús Moreno created this academy with one goal in mind: to bring real value to those who want to learn.</span><span data-l="es">Muchas personas llegan a la obra como ayudantes con ganas de aprender, pero sin explicaciones claras de lo que se hace todos los días: el trabajo eléctrico, los materiales de obra, la seguridad y el doblado de conduit EMT. Desde Charlotte, Carolina del Norte, Jesús Moreno creó esta academia con un objetivo en mente: aportar valor real a quienes quieren aprender.</span></p>
+        <p><span data-l="en">That is why EAE Academy brings together clear explanations in Spanish, structured training module by module, guided videos, an EMT bending simulator, and hands-on practice with instructor guidance, so every student understands the reason behind each step and arrives better prepared for the job site.</span><span data-l="es">Por eso la Academia EAE reúne explicaciones claras en español, formación estructurada módulo por módulo, videos guiados, un simulador de doblado EMT y práctica real con asesoramiento del instructor, para que cada estudiante entienda el porqué de cada paso y llegue mejor preparado a la obra.</span></p>
+        <div class="vals">
+          <div><b><span data-l="en">Helping people</span><span data-l="es">Ayudar a las personas</span></b><small><span data-l="en">Training designed for those starting out in the trade.</span><span data-l="es">Formación pensada para quienes empiezan en el oficio.</span></small></div>
+          <div><b><span data-l="en">Real value</span><span data-l="es">Valor real</span></b><small><span data-l="en">Clear explanations and practice you can use on the job.</span><span data-l="es">Explicaciones claras y práctica que se usa en la obra.</span></small></div>
+          <div><b><span data-l="en">Step by step</span><span data-l="es">Paso a paso</span></b><small><span data-l="en">From the basics to EMT conduit bending.</span><span data-l="es">Desde lo básico hasta el doblado de conduit EMT.</span></small></div>
+        </div>
+      </div>
+      <aside class="icard" aria-label="Contacto directo del instructor">
+        <div class="ihead">
+          <img class="iav" src="fotos/cara_instructor.png" width="64" height="64" alt="" loading="lazy" decoding="async">
+          <div><small class="rl"><span data-l="en">Your instructor</span><span data-l="es">Tu instructor</span></small><b class="nm">Jesús Moreno</b></div>
+        </div>
+        <div class="cl">
+          <a href="mailto:hola@elaprendizelectrico.com"><i aria-hidden="true">✉️</i>hola@elaprendizelectrico.com</a>
+          <a href="tel:+17042740016"><i aria-hidden="true">📞</i>+1 (704) 274-0016</a>
+          <span class="loc"><i aria-hidden="true">📍</i>Charlotte, North Carolina, USA</span>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- PREGUNTAS FRECUENTES -->
+<section class="band" id="faq">
+  <div class="wrap">
+    <p class="rutak">❓ <span data-l="en">FREQUENTLY ASKED QUESTIONS</span><span data-l="es">PREGUNTAS FRECUENTES</span></p>
+    <h2 class="rutah"><span data-l="en">Questions <span>and answers</span></span><span data-l="es">Preguntas <span>y respuestas</span></span></h2>
+    <div class="faq">
+      <details><summary><span data-l="en">What is EAE Academy?</span><span data-l="es">¿Qué es la Academia EAE?</span></summary><div class="fa"><p><span data-l="en">El Aprendiz Eléctrico Academy — EAE is an online training program in Spanish for people who work or want to work as electrician helpers in the United States. It includes 9 practical modules, guided videos, an EMT conduit bending simulator, and a final exam.</span><span data-l="es">El Aprendiz Eléctrico Academy — EAE es un programa de formación en línea en español para personas que trabajan o quieren trabajar como ayudantes de electricista en Estados Unidos. Incluye 9 módulos prácticos, videos guiados, un simulador de doblado de conduit EMT y un examen final.</span></p></div></details>
+      <details><summary><span data-l="en">Are the courses good for beginners?</span><span data-l="es">¿Los cursos sirven para principiantes?</span></summary><div class="fa"><p><span data-l="en">Yes. The path starts from zero with basic electricity and moves forward step by step through safety and OSHA, the tape measure, tools, materials, and EMT bending. No previous experience is required.</span><span data-l="es">Sí. La ruta empieza desde cero con electricidad básica y avanza paso a paso por seguridad y OSHA, la cinta métrica, las herramientas, los materiales y el doblado EMT. No necesitas experiencia previa.</span></p></div></details>
+      <details><summary><span data-l="en">How do digital certificates and verification work?</span><span data-l="es">¿Cómo funcionan los certificados digitales y su verificación?</span></summary><div class="fa"><p><span data-l="en">When you complete all the modules, pass the final exam, and finish your hands-on practice with instructor guidance, you receive a digital certificate with the instructor's electronic signature (ECDSA cryptographic signature) and a unique verification code with a QR code. Anyone, such as an employer, can scan the QR code or enter the code at <a href="https://verify.elaprendizelectrico.com/">verify.elaprendizelectrico.com</a> to confirm that the certificate is authentic.</span><span data-l="es">Cuando completas todos los módulos, apruebas el examen final y terminas tu práctica real con asesoramiento del instructor, recibes un certificado digital con la firma electrónica del instructor (firma criptográfica ECDSA) y un código de verificación único con QR. Cualquier persona, por ejemplo un empleador, puede escanear el QR o escribir el código en <a href="https://verify.elaprendizelectrico.com/">verify.elaprendizelectrico.com</a> para confirmar que el certificado es auténtico.</span></p></div></details>
+      <details><summary><span data-l="en">Is the certificate in English for U.S. employers?</span><span data-l="es">¿El certificado está en inglés para empleadores en EE. UU.?</span></summary><div class="fa"><p><span data-l="en">Yes. The certificate is issued in English so you can show it to employers and contractors in the United States, and it can be verified online at any time.</span><span data-l="es">Sí. El certificado se emite en inglés para que puedas mostrarlo a empleadores y contratistas en Estados Unidos, y se puede verificar en línea en cualquier momento.</span></p></div></details>
+      <details><summary><span data-l="en">Does the certificate replace a state electrician license?</span><span data-l="es">¿El certificado reemplaza una licencia estatal de electricista?</span></summary><div class="fa"><p><span data-l="en">No. The certificate confirms that you completed the EAE Academy training. It is educational and does not replace a state license, a permit, or official electrical inspections under the NEC.</span><span data-l="es">No. El certificado confirma que completaste la formación de la Academia EAE. Es educativo y no reemplaza una licencia estatal, un permiso ni las inspecciones eléctricas oficiales según el NEC.</span></p></div></details>
+      <details><summary><span data-l="en">Can I use it from a phone or a computer?</span><span data-l="es">¿Puedo entrar desde el celular o la computadora?</span></summary><div class="fa"><p><span data-l="en">Yes. EAE Academy works in the browser of your phone, tablet, or computer, with no installation required. Just open <a href="https://academia.elaprendizelectrico.com/">academia.elaprendizelectrico.com</a>.</span><span data-l="es">Sí. La Academia EAE funciona en el navegador de tu celular, tableta o computadora, sin necesidad de instalar nada. Solo abre <a href="https://academia.elaprendizelectrico.com/">academia.elaprendizelectrico.com</a>.</span></p></div></details>
+      <details><summary><span data-l="en">How can I contact the academy?</span><span data-l="es">¿Cómo contacto a la academia?</span></summary><div class="fa"><p><span data-l="en">Write to <a href="mailto:hola@elaprendizelectrico.com">hola@elaprendizelectrico.com</a> or call <a href="tel:+17042740016">+1 (704) 274-0016</a>. We are based in Charlotte, North Carolina.</span><span data-l="es">Escríbenos a <a href="mailto:hola@elaprendizelectrico.com">hola@elaprendizelectrico.com</a> o llama al <a href="tel:+17042740016">+1 (704) 274-0016</a>. Estamos en Charlotte, Carolina del Norte.</span></p></div></details>
     </div>
   </div>
 </section>
@@ -203,28 +335,29 @@ footer a{color:#cbd5e1}
 <!-- ACCESOS -->
 <section class="band soft" id="accesos">
   <div class="wrap">
-    <p class="rutak">🔗 ACCESOS RÁPIDOS</p>
-    <h2 class="rutah">Todo en <span>un solo lugar</span></h2>
+    <p class="rutak">🔗 <span data-l="en">QUICK ACCESS</span><span data-l="es">ACCESOS RÁPIDOS</span></p>
+    <h2 class="rutah"><span data-l="en">Everything in <span>one place</span></span><span data-l="es">Todo en <span>un solo lugar</span></span></h2>
     <div class="acc">
       <div class="card">
         <span class="ic" aria-hidden="true">🎓</span>
-        <h3>Academia EAE</h3>
-        <p>Entra a tus módulos, la videoteca, el simulador de doblado EMT y tu avance.</p>
-        <a class="btn pri" href="https://academia.elaprendizelectrico.com/">Entrar a la Academia EAE</a>
+        <h3><span data-l="en">EAE Academy</span><span data-l="es">Academia EAE</span></h3>
+        <p><span data-l="en">Open your modules, the video library, the EMT bending simulator, and your progress.</span><span data-l="es">Entra a tus módulos, la videoteca, el simulador de doblado EMT y tu avance.</span></p>
+        <a class="btn pri" href="https://academia.elaprendizelectrico.com/"><span data-l="en">Enter EAE Academy</span><span data-l="es">Entrar a la Academia EAE</span></a>
       </div>
       <div class="card">
         <span class="ic" aria-hidden="true">🔎</span>
-        <h3>Verificador de Certificados</h3>
-        <p>Escanea el código QR del certificado o escribe su código para confirmar que es auténtico.</p>
-        <a class="btn" href="https://verify.elaprendizelectrico.com/">Verificar un certificado</a>
+        <h3><span data-l="en">Certificate Verifier</span><span data-l="es">Verificador de Certificados</span></h3>
+        <p><span data-l="en">Scan the QR code on the certificate or type its code to confirm it is authentic.</span><span data-l="es">Escanea el código QR del certificado o escribe su código para confirmar que es auténtico.</span></p>
+        <a class="btn" href="https://verify.elaprendizelectrico.com/"><span data-l="en">Verify a certificate</span><span data-l="es">Verificar un certificado</span></a>
       </div>
       <div class="card">
         <span class="ic" aria-hidden="true">✉️</span>
-        <h3>Contacto oficial</h3>
-        <p>Escríbenos por correo y te respondemos.</p>
+        <h3><span data-l="en">Official contact</span><span data-l="es">Contacto oficial</span></h3>
+        <p><span data-l="en">Write to us by email or call us.</span><span data-l="es">Escríbenos por correo o llámanos.</span></p>
         <div class="mails">
-          <a href="mailto:hola@elaprendizelectrico.com"><b>hola@elaprendizelectrico.com</b><small>Consultas generales</small></a>
-          <a href="mailto:cursos@elaprendizelectrico.com"><b>cursos@elaprendizelectrico.com</b><small>Inscripciones y prácticas</small></a>
+          <a href="mailto:hola@elaprendizelectrico.com"><b>hola@elaprendizelectrico.com</b><small><span data-l="en">General inquiries</span><span data-l="es">Consultas generales</span></small></a>
+          <a href="mailto:cursos@elaprendizelectrico.com"><b>cursos@elaprendizelectrico.com</b><small><span data-l="en">Enrollment and practice sessions</span><span data-l="es">Inscripciones y prácticas</span></small></a>
+          <a href="tel:+17042740016"><b>+1 (704) 274-0016</b><small><span data-l="en">Phone</span><span data-l="es">Teléfono</span></small></a>
         </div>
       </div>
     </div>
@@ -235,10 +368,10 @@ footer a{color:#cbd5e1}
 <!-- Cuando Jesús comparta sus enlaces: cambia cada <li> por <li><a href="URL_REAL" target="_blank" rel="noopener">…</a></li> y quita el <span class="prox"> y la clase "prox-on". -->
 <section class="band prox-on" id="redes">
   <div class="wrap">
-    <p class="rutak">📱 REDES SOCIALES <span class="prox">Próximamente</span></p>
-    <h2 class="rutah">Síguenos <span>pronto</span></h2>
-    <p class="rutas">Estamos preparando nuestras redes oficiales. Mientras tanto, escríbenos a <a href="mailto:hola@elaprendizelectrico.com">hola@elaprendizelectrico.com</a>.</p>
-    <ul class="social" aria-label="Redes sociales, próximamente">
+    <p class="rutak">📱 <span data-l="en">SOCIAL MEDIA</span><span data-l="es">REDES SOCIALES</span> <span class="prox"><span data-l="en">Coming soon</span><span data-l="es">Próximamente</span></span></p>
+    <h2 class="rutah"><span data-l="en">Follow us <span>soon</span></span><span data-l="es">Síguenos <span>pronto</span></span></h2>
+    <p class="rutas"><span data-l="en">We are preparing our official social media. In the meantime, write to us at <a href="mailto:hola@elaprendizelectrico.com">hola@elaprendizelectrico.com</a>.</span><span data-l="es">Estamos preparando nuestras redes oficiales. Mientras tanto, escríbenos a <a href="mailto:hola@elaprendizelectrico.com">hola@elaprendizelectrico.com</a>.</span></p>
+    <ul class="social" aria-label="Social media, coming soon">
       <li data-red="youtube"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23.5 12 31 31 0 0 0 23 7.2zM9.8 15.3V8.7l5.7 3.3z"/></svg>YouTube</li>
       <li data-red="tiktok"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M16.5 2h-3.2v13.2a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.4a5.8 5.8 0 1 0 5 5.8V8.6a6.6 6.6 0 0 0 4 1.4V6.8A3.6 3.6 0 0 1 16.5 3z"/></svg>TikTok</li>
       <li data-red="instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>Instagram</li>
@@ -250,11 +383,11 @@ footer a{color:#cbd5e1}
 <!-- CIERRE -->
 <section class="band dark cta2">
   <div class="wrap">
-    <h2>¿Listo para empezar en la obra?</h2>
-    <p>Entra a la Academia EAE y comienza con el Módulo 1 · Electricidad básica.</p>
+    <h2><span data-l="en">Ready to start on the job site?</span><span data-l="es">¿Listo para empezar en la obra?</span></h2>
+    <p><span data-l="en">Enter EAE Academy and begin with Module 1 · Basic electricity.</span><span data-l="es">Entra a la Academia EAE y comienza con el Módulo 1 · Electricidad básica.</span></p>
     <div class="row">
-      <a class="btn pri" href="https://academia.elaprendizelectrico.com/">Entrar a la Academia EAE</a>
-      <a class="btn sec" href="https://verify.elaprendizelectrico.com/">Verificar un Certificado QR</a>
+      <a class="btn pri" href="https://academia.elaprendizelectrico.com/"><span data-l="en">Enter EAE Academy</span><span data-l="es">Entrar a la Academia EAE</span></a>
+      <a class="btn sec" href="https://verify.elaprendizelectrico.com/"><span data-l="en">Verify a QR Certificate</span><span data-l="es">Verificar un Certificado QR</span></a>
     </div>
   </div>
 </section>
@@ -262,10 +395,48 @@ footer a{color:#cbd5e1}
 
 <footer class="band dark">
   <div class="wrap">
-    <div><b class="fb">El Aprendiz Eléctrico Academy — EAE</b><small>Formación para ayudantes de electricista</small></div>
-    <p>Material introductorio para ayudantes. Confirma con tu instructor las medidas de dobladora, los nombres de jerga y los enlaces externos.</p>
-    <div class="fr"><span>© 2026 El Aprendiz Eléctrico</span><span>Hecho con orgullo para la obra 💛</span><a href="mailto:hola@elaprendizelectrico.com">hola@elaprendizelectrico.com</a></div>
+    <div><b class="fb">El Aprendiz Eléctrico Academy — EAE</b><small><span data-l="en">TRAINING FOR ELECTRICIAN HELPERS</span><span data-l="es">FORMACIÓN PARA AYUDANTES DE ELECTRICISTA</span></small></div>
+    <p><span data-l="en">Introductory material for helpers. Confirm bender measurements, slang names, and external links with your instructor.</span><span data-l="es">Material introductorio para ayudantes. Confirma con tu instructor las medidas de dobladora, los nombres de jerga y los enlaces externos.</span></p>
+    <nav class="fl" aria-label="Legal">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms &amp; Conditions</a>
+      <a href="https://verify.elaprendizelectrico.com/">Verify Certificate</a>
+    </nav>
+    <div class="fc"><a href="mailto:hola@elaprendizelectrico.com">hola@elaprendizelectrico.com</a><a href="tel:+17042740016">+1 (704) 274-0016</a><span>Charlotte, North Carolina, USA</span></div>
+    <div class="fr"><span>© 2026 El Aprendiz Eléctrico</span><span><span data-l="en">Made with pride for the job site 💛</span><span data-l="es">Hecho con orgullo para la obra 💛</span></span></div>
   </div>
 </footer>
+<script>
+(function(){
+  var META={
+    en:{title:'El Aprendiz Eléctrico Academy — EAE',desc:"Learn the electrician trade in Spanish: real electrical work, NEC fundamentals and EMT conduit bending. 9 practical modules, 15 guided videos, an EMT bending simulator and an official certificate verifiable by QR code.",
+        alt:'EAE Academy logo, El Aprendiz Eléctrico, over a data center with bent EMT conduit',
+        nav:'Sections',legal:'Legal and verification',social:'Social media, coming soon',contact:'Direct contact with the instructor'},
+    es:{title:'El Aprendiz Eléctrico Academy — EAE',desc:"Aprende el oficio de electricista en español: trabajo eléctrico real, fundamentos del NEC y doblado de conduit EMT. 9 módulos prácticos, 15 videos guiados, simulador de doblado EMT y certificado oficial verificable con QR.",
+        alt:'Logo de la Academia EAE, El Aprendiz Eléctrico, sobre un data center con tubería EMT doblada',
+        nav:'Secciones',legal:'Legales y verificación',social:'Redes sociales, próximamente',contact:'Contacto directo del instructor'}
+  };
+  function apply(l,save){
+    if(l!=='es')l='en';
+    var d=document.documentElement;d.lang=l;
+    var m=META[l];document.title=m.title;
+    var q=function(s){return document.querySelector(s)};
+    var x=q('meta[name="description"]');if(x)x.content=m.desc;
+    x=q('meta[property="og:description"]');if(x)x.content=m.desc;
+    x=q('meta[name="twitter:description"]');if(x)x.content=m.desc;
+    x=q('meta[property="og:locale"]');if(x)x.content=l==='es'?'es_US':'en_US';
+    x=q('img.art');if(x)x.alt=m.alt;
+    x=q('header.top nav');if(x)x.setAttribute('aria-label',m.nav);
+    x=q('footer nav.fl');if(x)x.setAttribute('aria-label',m.legal);
+    x=q('ul.social');if(x)x.setAttribute('aria-label',m.social);
+    x=q('aside.icard');if(x)x.setAttribute('aria-label',m.contact);
+    document.querySelectorAll('.langsw button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.setlang===l?'true':'false')});
+    if(save){try{localStorage.setItem('eae_lang',l)}catch(e){}}
+  }
+  apply(document.documentElement.lang,false);
+  document.querySelectorAll('.langsw button').forEach(function(b){b.addEventListener('click',function(){apply(b.dataset.setlang,true)})});
+  window.addEventListener('storage',function(e){if(e.key==='eae_lang'&&e.newValue)apply(e.newValue,false)});
+})();
+</script>
 </body>
 </html>
