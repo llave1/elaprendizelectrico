@@ -7,8 +7,11 @@ Página principal de **El Aprendiz Eléctrico** (`https://elaprendizelectrico.co
 - `portada.jpg`: imagen de vista previa para WhatsApp y redes (1200×630).
 - `icono-*.png`: favicon e icono de pantalla de inicio.
 
-## Redes sociales
-En la sección `#redes` hay cuatro elementos `<li data-red="youtube|tiktok|instagram|facebook">` sin enlace (marcados «Próximamente»). Cuando existan los enlaces reales, cambia cada `<li>` por `<li><a href="URL_REAL" target="_blank" rel="noopener">…</a></li>` y quita la etiqueta «Próximamente».
+## Lección de muestra, recursos e inscripción
+- `#muestra`: lección de muestra abierta sin login (offset de 30° en EMT, calculadora rápida y 2 preguntas con explicación inmediata). Usa los mismos multiplicadores y encogimientos del curso.
+- `#recursos`: hojas rápidas gratuitas en PDF A5 para la obra: `EAE-Guia-Rapida-Doblado-EMT.pdf` y `EAE-Guia-Rapida-Calibres-NEC.pdf`.
+- `#inscripcion`: qué incluye la Academia y cómo solicitar la inscripción por WhatsApp o a `cursos@`. No se publica precio porque todavía no hay uno confirmado.
+- La sección de redes sociales marcada «Próximamente» se quitó. Cuando existan los enlaces reales, se puede volver a agregar con las URL oficiales.
 
 ## Dominio propio
 `CNAME` contiene `elaprendizelectrico.com`: la portada se publica en `https://elaprendizelectrico.com/`.

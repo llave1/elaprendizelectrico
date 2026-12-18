@@ -149,11 +149,6 @@ header.top .bae{font-weight:700;color:#facc15;font-size:13px;white-space:nowrap}
 .mails b{font-size:15px;word-break:break-all}
 .mails small{color:var(--mut);font-size:13px}
 
-/* Redes sociales (próximamente) */
-.social{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;padding:0;list-style:none}
-.social li{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:8px 14px;border-radius:999px;border:1.5px dashed var(--line);background:var(--card);color:var(--mut);font-weight:700;font-size:15px}
-.social svg{width:22px;height:22px;flex:none}
-.prox{display:inline-block;margin-left:2px;font-size:11px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;background:light-dark(#fef3c7,#3a3005);color:light-dark(#92400e,#fde68a);border-radius:6px;padding:1px 6px}
 
 /* Cierre */
 .cta2{text-align:center}
@@ -218,6 +213,83 @@ footer .fc{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px}
 footer .fc a{color:#facc15;font-weight:700;text-decoration:none}
 footer .fc span{color:#cbd5e1}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Enlace de muestra en la portada */
+.hero .trial{margin:12px 0 0;font-size:15px}
+.hero .trial{display:flex;flex-wrap:wrap;gap:4px 14px}.hero .trial a{color:#fde68a;font-weight:700;text-decoration:underline;text-decoration-color:var(--y);text-underline-offset:4px}
+
+/* Lección de muestra */
+.ml{margin-top:18px;background:var(--nav);color:#fff;border-radius:18px;border:1px solid #1e293b;box-shadow:0 10px 30px rgba(15,23,42,.22);overflow:hidden}
+.ml .mltop{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;padding:14px 18px;border-bottom:1px solid #24314d;background:#0b1222}
+.ml .mltop b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:22px;letter-spacing:.3px}
+.ml .badge{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;background:var(--y);color:#0f172a;border-radius:999px;padding:4px 10px}
+.ml .mlbody{display:grid;gap:16px;padding:18px}
+.ml h3{font-size:21px;color:#facc15;margin:0 0 6px}
+.ml p{color:#e2e8f0;margin:.2em 0 .6em}
+.ml .steps{margin:8px 0 0;padding:0;list-style:none;counter-reset:ms;display:grid;gap:8px}
+.ml .steps li{counter-increment:ms;display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start;background:#131b2e;border:1px solid #24314d;border-radius:12px;padding:10px 12px;font-size:15px;color:#f1f5f9}
+.ml .steps li::before{content:counter(ms);width:30px;height:30px;border-radius:8px;display:grid;place-items:center;background:var(--y);color:#0f172a;font-weight:800;font-size:14px}
+.ml .calc{background:#131b2e;border:1px solid #24314d;border-top:5px solid var(--y);border-radius:14px;padding:14px}
+.ml .calc label{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
+.ml .crow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.ml input[type=number]{width:110px;min-height:48px;font:800 20px Montserrat,sans-serif;padding:6px 10px;border-radius:10px;border:2px solid #64748b;background:#0b1222;color:#fff}
+.ml input[type=range]{flex:1 1 160px;accent-color:#facc15;min-height:44px}
+.ml input:focus-visible{outline:3px solid #3b82f6;outline-offset:2px}
+.ml .angs{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.ml .angs button{font:800 14px Montserrat,sans-serif;min-height:44px;min-width:58px;padding:6px 10px;border-radius:10px;border:1.5px solid #64748b;background:#0b1222;color:#e2e8f0;cursor:pointer}
+.ml .angs button[aria-pressed="true"]{background:var(--y);border-color:var(--y);color:#0f172a}
+.ml .angs button:focus-visible{outline:3px solid #3b82f6;outline-offset:2px}
+.ml .outs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.ml .out{background:#0b1222;border:1px solid #24314d;border-radius:12px;padding:10px 12px}
+.ml .out small{display:block;color:#facc15;font-weight:800;font-size:11px;letter-spacing:.6px;text-transform:uppercase}
+.ml .out b{display:block;font-size:22px;margin-top:2px}
+.ml .out span{display:block;color:#cbd5e1;font-size:13px;margin-top:2px}
+.ml .fig{margin-top:12px;background:#fff;border-radius:12px;padding:6px}
+.ml .fig svg{display:block;width:100%;height:auto}
+.ml .quiz{display:grid;gap:12px}
+.ml .q{background:#131b2e;border:1px solid #24314d;border-radius:14px;padding:14px}
+.ml .q p.qt{font-weight:700;color:#fff;margin:0 0 10px}
+.ml .opts{display:grid;gap:8px}
+.ml .opts button{font:700 15px Montserrat,sans-serif;text-align:left;min-height:48px;padding:10px 14px;border-radius:10px;border:1.5px solid #64748b;background:#0b1222;color:#f8fafc;cursor:pointer}
+.ml .opts button:hover:not(:disabled){border-color:var(--y)}
+.ml .opts button:focus-visible{outline:3px solid #3b82f6;outline-offset:2px}
+.ml .opts button:disabled{cursor:default;opacity:.85}
+.ml .opts button.ok{background:#14532d;border-color:#4ade80;color:#fff;opacity:1}
+.ml .opts button.no{background:#7f1d1d;border-color:#f87171;color:#fff;opacity:1}
+.ml .fb{margin:10px 0 0;padding:10px 12px;border-radius:10px;font-size:14.5px;display:none}
+.ml .fb.show{display:block}
+.ml .fb.ok{background:#052e16;border:1px solid #4ade80;color:#dcfce7}
+.ml .fb.no{background:#450a0a;border:1px solid #f87171;color:#fee2e2}
+.ml .score{font-weight:800;color:#fde68a;margin:0}
+.ml .mlfoot{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 18px;border-top:1px solid #24314d;background:#0b1222}
+.ml .mlfoot .btn.sec{border-color:#64748b;color:#fff}
+.ml .mlfoot small{color:#cbd5e1;font-size:13px}
+@media(min-width:900px){.ml .mlbody{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:20px;padding:22px}.ml .quiz{grid-column:1/-1;grid-template-columns:1fr 1fr}}
+@media(max-width:380px){.ml .outs{grid-template-columns:1fr}}
+
+/* Recursos gratuitos */
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;margin-top:16px}
+.res .card{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:start;border-top:5px solid var(--y);border-radius:16px}
+.res .pdf{width:64px;height:84px;border-radius:8px;background:var(--nav);color:#facc15;display:grid;place-items:center;font:800 13px Montserrat,sans-serif;letter-spacing:1px;border-bottom:6px solid var(--y)}
+.res h3{margin:0 0 4px;font-size:21px}
+.res p{margin:0 0 10px;color:var(--txt2);font-size:14.5px}
+.res small{display:block;color:var(--mut);font-size:12.5px;margin-top:6px}
+
+/* Inscripción */
+.enr{display:grid;gap:16px;margin-top:18px}
+.enr .inc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px}
+.enr .inc li{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:15px;font-weight:600}
+.enr .inc li i{font-style:normal;flex:none;width:26px;height:26px;border-radius:50%;background:var(--y);color:#0f172a;display:grid;place-items:center;font-weight:800;font-size:14px}
+.enr .how{background:var(--nav);color:#fff;border-radius:18px;padding:20px;border:1px solid #1e293b;box-shadow:0 10px 30px rgba(15,23,42,.2)}
+.enr .how h3{color:#facc15;font-size:24px}
+.enr .how ol{margin:6px 0 14px;padding-left:22px;color:#e2e8f0}
+.enr .how li{margin:4px 0}
+.enr .how .btns{display:grid;gap:10px}
+.enr .how .btn{width:100%}
+.enr .how .btn.sec{border-color:#64748b;color:#fff}
+.enr .how small{display:block;color:#cbd5e1;font-size:13px;margin-top:10px}
+@media(min-width:900px){.enr{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:start}}
+section[id]{scroll-margin-top:72px}
 </style>
 
 <body>
@@ -226,8 +298,11 @@ footer .fc span{color:#cbd5e1}
   <a class="brand" href="#inicio"><svg class="bolt" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#facc15"/><path d="M18 4 8 18h7l-2 10 11-15h-7z" fill="#0f172a"/></svg><span>El Aprendiz Eléctrico <small class="bae">Academy · EAE</small></span></a>
   <nav aria-label="Sections">
     <a href="#programa"><span data-l="en">The program</span><span data-l="es">El programa</span></a>
+    <a href="#muestra"><span data-l="en">Sample lesson</span><span data-l="es">Lección de muestra</span></a>
+    <a href="#recursos"><span data-l="en">Free guides</span><span data-l="es">Guías gratis</span></a>
     <a href="#instructor"><span data-l="en">Instructor</span><span data-l="es">Instructor</span></a>
     <a href="#faq"><span data-l="en">FAQ</span><span data-l="es">Preguntas</span></a>
+    <a href="#inscripcion"><span data-l="en">Enrollment</span><span data-l="es">Inscripción</span></a>
     <a href="#accesos"><span data-l="en">Access</span><span data-l="es">Accesos</span></a>
   </nav>
   <div class="langsw" role="group" aria-label="Language / Idioma">
@@ -249,6 +324,7 @@ footer .fc span{color:#cbd5e1}
         <a class="btn pri" href="https://academia.elaprendizelectrico.com/"><span data-l="en">Enter EAE Academy</span><span data-l="es">Entrar a la Academia EAE</span><small><span data-l="en">9 modules from your phone</span><span data-l="es">9 módulos desde tu teléfono</span></small></a>
         <a class="btn sec" href="https://verify.elaprendizelectrico.com/"><span data-l="en">Verify a QR Certificate</span><span data-l="es">Verificar un Certificado QR</span><small><span data-l="en">Check whether a certificate is authentic</span><span data-l="es">Comprueba si un certificado es auténtico</span></small></a>
       </div>
+      <p class="trial"><a href="#muestra">🧪 <span data-l="en">Try a free sample lesson, no sign-in</span><span data-l="es">Prueba una lección de muestra gratis, sin iniciar sesión</span></a><a href="#recursos">📥 <span data-l="en">Free job-site guides (PDF)</span><span data-l="es">Guías gratis para la obra (PDF)</span></a></p>
     </div>
     <img class="art" src="fotos/portada-eae2.webp?v=3" width="2172" height="724" alt="Logo de la Academia EAE, El Aprendiz Eléctrico, sobre un data center con tubería EMT doblada" decoding="async" fetchpriority="high">
   </div>
@@ -290,6 +366,98 @@ footer .fc span{color:#cbd5e1}
     </div>
   </div>
 </section>
+
+<!-- LECCIÓN DE MUESTRA -->
+<section class="band" id="muestra">
+  <div class="wrap">
+    <p class="rutak">🧪 <span data-l="en">FREE SAMPLE LESSON</span><span data-l="es">LECCIÓN DE MUESTRA GRATIS</span></p>
+    <h2 class="rutah"><span data-l="en">Try a real lesson <span>without signing in</span></span><span data-l="es">Prueba una lección real <span>sin iniciar sesión</span></span></h2>
+    <p class="rutas"><span data-l="en">EMT bending: the 30° offset. Learn the rule, use the quick calculator, and answer 2 practice questions with instant explanations.</span><span data-l="es">Doblado de EMT: el offset de 30°. Aprende la regla, usa la calculadora rápida y responde 2 preguntas de práctica con explicación inmediata.</span></p>
+    <div class="ml" id="mlesson">
+      <div class="mltop"><b><span data-l="en">Sample lesson · Offset 30°</span><span data-l="es">Lección de muestra · Offset de 30°</span></b><span class="badge">🔓 <span data-l="en">No login needed</span><span data-l="es">Sin login</span></span></div>
+      <div class="mlbody">
+        <div>
+          <h3><span data-l="en">1 · The rule</span><span data-l="es">1 · La regla</span></h3>
+          <p><span data-l="en">An <b>offset</b> is two equal bends in opposite directions that raise the conduit over or around an obstacle. For 30°:</span><span data-l="es">Un <b>offset</b> son dos dobleces iguales en sentido contrario que suben el tubo para pasar un obstáculo. Para 30°:</span></p>
+          <ol class="steps">
+            <li><span data-l="en"><span><b>Distance between marks</b> = height of the obstacle × 2.</span></span><span data-l="es"><span><b>Distancia entre marcas</b> = altura del obstáculo × 2.</span></span></li>
+            <li><span data-l="en"><span><b>Shrink</b> = height × 1/4″ per inch of height. Add it to the mark next to the obstacle.</span></span><span data-l="es"><span><b>Encogimiento (shrink)</b> = altura × 1/4″ por cada pulgada de altura. Se suma a la marca que queda junto al obstáculo.</span></span></li>
+            <li><span data-l="en"><span>Both bends are made with the <b>arrow</b> of the bender; rotate the conduit 180° between them.</span></span><span data-l="es"><span>Los dos dobleces se hacen con la <b>flecha</b> de la dobladora; gira el tubo 180° entre uno y otro.</span></span></li>
+          </ol>
+        </div>
+        <div class="calc">
+          <h3><span data-l="en">2 · Quick calculator</span><span data-l="es">2 · Calculadora rápida</span></h3>
+          <label for="mlh"><span data-l="en">Height of the obstacle (inches)</span><span data-l="es">Altura del obstáculo (pulgadas)</span></label>
+          <div class="crow">
+            <input type="number" id="mlh" min="0.5" max="24" step="0.5" value="4" inputmode="decimal">
+            <input type="range" id="mlr" min="0.5" max="12" step="0.5" value="4" aria-label="Altura del obstáculo / Height of the obstacle">
+          </div>
+          <div class="angs" role="group" aria-label="Ángulo / Angle" id="mlangs">
+            <button type="button" data-a="10" aria-pressed="false">10°</button>
+            <button type="button" data-a="22.5" aria-pressed="false">22.5°</button>
+            <button type="button" data-a="30" aria-pressed="true">30°</button>
+            <button type="button" data-a="45" aria-pressed="false">45°</button>
+            <button type="button" data-a="60" aria-pressed="false">60°</button>
+          </div>
+          <div class="outs" aria-live="polite">
+            <div class="out"><small><span data-l="en">Distance between marks</span><span data-l="es">Distancia entre marcas</span></small><b id="mld">8″</b><span id="mldf"></span></div>
+            <div class="out"><small><span data-l="en">Shrink</span><span data-l="es">Encogimiento (shrink)</span></small><b id="mls">1″</b><span id="mlsf"></span></div>
+          </div>
+          <div class="fig" aria-hidden="true">
+            <svg viewBox="0 0 520 170" font-family="Montserrat,sans-serif">
+              <defs><marker id="mlar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#0f172a"/></marker></defs>
+              <path d="M300 108 H505 V130 H300 Z" fill="#e2e8f0" stroke="#94a3b8"/>
+              <path d="M15 130 H150 L262 84 H505" fill="none" stroke="#94a3b8" stroke-width="11" stroke-linejoin="round"/>
+              <path d="M15 130 H150 L262 84 H505" fill="none" stroke="#f1f5f9" stroke-width="6" stroke-linejoin="round"/>
+              <line x1="150" y1="116" x2="150" y2="140" stroke="#dc2626" stroke-width="3"/>
+              <line x1="262" y1="72" x2="262" y2="96" stroke="#dc2626" stroke-width="3"/>
+              <text x="150" y="158" font-size="13" font-weight="800" fill="#dc2626" text-anchor="middle">A</text>
+              <text x="248" y="68" font-size="13" font-weight="800" fill="#dc2626" text-anchor="middle">B</text>
+              <line x1="150" y1="52" x2="262" y2="52" stroke="#0f172a" stroke-width="1.6" marker-start="url(#mlar)" marker-end="url(#mlar)"/>
+              <line x1="150" y1="46" x2="150" y2="114" stroke="#94a3b8" stroke-dasharray="3 3"/>
+              <line x1="262" y1="46" x2="262" y2="70" stroke="#94a3b8" stroke-dasharray="3 3"/>
+              <text x="206" y="42" font-size="13" font-weight="800" fill="#0f172a" text-anchor="middle" id="mlfigd">8″</text>
+              <line x1="420" y1="88" x2="420" y2="126" stroke="#b45309" stroke-width="3"/>
+              <text x="428" y="112" font-size="13" font-weight="800" fill="#b45309" id="mlfigh">4″</text>
+              <text x="176" y="100" font-size="12" font-weight="800" fill="#0f172a" id="mlfiga1">30°</text>
+              <text x="290" y="74" font-size="12" font-weight="800" fill="#0f172a" id="mlfiga2">30°</text>
+              <text x="16" y="24" font-size="12" font-weight="700" fill="#334155">Offset · A → B</text>
+            </svg>
+          </div>
+        </div>
+        <div class="quiz" id="mlquiz">
+          <div class="q" data-q="0" data-ans="1">
+            <h3><span data-l="en">3 · Practice</span><span data-l="es">3 · Práctica</span></h3>
+            <p class="qt"><span data-l="en">Question 1. A 30° offset must rise 6″. What is the distance between marks?</span><span data-l="es">Pregunta 1. Un offset de 30° tiene que subir 6″. ¿Cuál es la distancia entre marcas?</span></p>
+            <div class="opts">
+              <button type="button" data-i="0">6″</button>
+              <button type="button" data-i="1">12″</button>
+              <button type="button" data-i="2">8.4″</button>
+            </div>
+            <p class="fb" role="status"></p>
+          </div>
+          <div class="q" data-q="1" data-ans="2">
+            <h3><span data-l="en">Practice</span><span data-l="es">Práctica</span></h3>
+            <p class="qt"><span data-l="en">Question 2. For that same 30° offset rising 6″, how much shrink do you add?</span><span data-l="es">Pregunta 2. Para ese mismo offset de 30° que sube 6″, ¿cuánto encogimiento (shrink) se suma?</span></p>
+            <div class="opts">
+              <button type="button" data-i="0">3/4″</button>
+              <button type="button" data-i="1">6″</button>
+              <button type="button" data-i="2">1 1/2″</button>
+            </div>
+            <p class="fb" role="status"></p>
+          </div>
+          <p class="score" id="mlscore" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="mlfoot">
+        <a class="btn pri" href="https://academia.elaprendizelectrico.com/"><span data-l="en">Continue in EAE Academy</span><span data-l="es">Seguir en la Academia EAE</span></a>
+        <a class="btn sec" href="#recursos"><span data-l="en">Download the free guides</span><span data-l="es">Descargar las guías gratis</span></a>
+        <small><span data-l="en">This sample uses the same multipliers and shrink values taught in the Academy.</span><span data-l="es">Esta muestra usa los mismos multiplicadores y valores de encogimiento que se enseñan en la Academia.</span></small>
+      </div>
+    </div>
+  </div>
+</section>
+
 
 <!-- SOBRE EL INSTRUCTOR -->
 <section class="band soft" id="instructor">
@@ -371,19 +539,64 @@ footer .fc span{color:#cbd5e1}
   </div>
 </section>
 
-<!-- REDES SOCIALES -->
-<!-- Cuando Jesús comparta sus enlaces: cambia cada <li> por <li><a href="URL_REAL" target="_blank" rel="noopener">…</a></li> y quita el <span class="prox"> y la clase "prox-on". -->
-<section class="band prox-on" id="redes">
+<!-- RECURSOS GRATUITOS -->
+<section class="band soft" id="recursos">
   <div class="wrap">
-    <p class="rutak">📱 <span data-l="en">SOCIAL MEDIA</span><span data-l="es">REDES SOCIALES</span> <span class="prox"><span data-l="en">Coming soon</span><span data-l="es">Próximamente</span></span></p>
-    <h2 class="rutah"><span data-l="en">Follow us <span>soon</span></span><span data-l="es">Síguenos <span>pronto</span></span></h2>
-    <p class="rutas"><span data-l="en">We are preparing our official social media. In the meantime, write to us at <a href="mailto:hola@elaprendizelectrico.com">hola@elaprendizelectrico.com</a>.</span><span data-l="es">Estamos preparando nuestras redes oficiales. Mientras tanto, escríbenos a <a href="mailto:hola@elaprendizelectrico.com">hola@elaprendizelectrico.com</a>.</span></p>
-    <ul class="social" aria-label="Social media, coming soon">
-      <li data-red="youtube"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23.5 12 31 31 0 0 0 23 7.2zM9.8 15.3V8.7l5.7 3.3z"/></svg>YouTube</li>
-      <li data-red="tiktok"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M16.5 2h-3.2v13.2a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.4a5.8 5.8 0 1 0 5 5.8V8.6a6.6 6.6 0 0 0 4 1.4V6.8A3.6 3.6 0 0 1 16.5 3z"/></svg>TikTok</li>
-      <li data-red="instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>Instagram</li>
-      <li data-red="facebook"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.4V14h2.7v8z"/></svg>Facebook</li>
-    </ul>
+    <p class="rutak">📥 <span data-l="en">FREE JOB-SITE RESOURCES</span><span data-l="es">RECURSOS GRATIS PARA LA OBRA</span></p>
+    <h2 class="rutah"><span data-l="en">Quick guides <span>for your phone</span></span><span data-l="es">Hojas rápidas <span>para tu celular</span></span></h2>
+    <p class="rutas"><span data-l="en">Free A5 PDF reference sheets in Spanish, with the English names of the materials, ready to save on your phone and check on the job site.</span><span data-l="es">Hojas de consulta gratis en PDF tamaño A5, en español y con los nombres de los materiales en inglés, listas para guardar en tu celular y revisar en la obra.</span></p>
+    <div class="res">
+      <div class="card">
+        <div class="pdf" aria-hidden="true">PDF</div>
+        <div>
+          <h3><span data-l="en">EMT Bending Quick Guide</span><span data-l="es">Guía rápida de doblado EMT</span></h3>
+          <p><span data-l="en">Offset multipliers and shrink (10° to 60°), 90° stub take-up for 1/2″, 3/4″ and 1″ EMT, and the bender marks: arrow, notch and star. 2 pages.</span><span data-l="es">Multiplicadores y encogimiento de offsets (10° a 60°), deducción del stub de 90° para EMT de 1/2″, 3/4″ y 1″, y las marcas de la dobladora: flecha, muesca y estrella. 2 páginas.</span></p>
+          <a class="btn pri" href="EAE-Guia-Rapida-Doblado-EMT.pdf" download>⬇ <span data-l="en">Download PDF</span><span data-l="es">Descargar PDF</span></a>
+          <small>EAE-Guia-Rapida-Doblado-EMT.pdf · A5</small>
+        </div>
+      </div>
+      <div class="card">
+        <div class="pdf" aria-hidden="true">PDF</div>
+        <div>
+          <h3><span data-l="en">Wire Gauges and NEC Quick Guide</span><span data-l="es">Guía rápida de calibres y NEC</span></h3>
+          <p><span data-l="en">Copper AWG 14 to 2 with typical breakers (NEC 240.4(D)), reference ampacities at 60 °C and 75 °C (Table 310.16), and wire colors for 120/208 V and 277/480 V. 2 pages.</span><span data-l="es">AWG de cobre del 14 al 2 con breakers típicos (NEC 240.4(D)), ampacidad de referencia a 60 °C y 75 °C (Tabla 310.16) y colores de cables para 120/208 V y 277/480 V. 2 páginas.</span></p>
+          <a class="btn pri" href="EAE-Guia-Rapida-Calibres-NEC.pdf" download>⬇ <span data-l="en">Download PDF</span><span data-l="es">Descargar PDF</span></a>
+          <small>EAE-Guia-Rapida-Calibres-NEC.pdf · A5</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSCRIPCIÓN -->
+<section class="band" id="inscripcion">
+  <div class="wrap">
+    <p class="rutak">📝 <span data-l="en">ENROLLMENT</span><span data-l="es">INSCRIPCIÓN</span></p>
+    <h2 class="rutah"><span data-l="en">How to join <span>EAE Academy</span></span><span data-l="es">Cómo inscribirte en <span>la Academia EAE</span></span></h2>
+    <p class="rutas"><span data-l="en">This is what you get as a student, and how to request your enrollment.</span><span data-l="es">Esto es lo que recibes como estudiante y cómo solicitar tu inscripción.</span></p>
+    <div class="enr">
+      <ul class="inc">
+        <li><i aria-hidden="true">✓</i><span><span data-l="en"><b>9 practical modules</b> in Spanish, from basic electricity to EMT bending.</span><span data-l="es"><b>9 módulos prácticos</b> en español, desde electricidad básica hasta el doblado EMT.</span></span></li>
+        <li><i aria-hidden="true">✓</i><span><span data-l="en"><b>15 guided videos</b> and an interactive EMT bending simulator.</span><span data-l="es"><b>15 videos guiados</b> y un simulador interactivo de doblado EMT.</span></span></li>
+        <li><i aria-hidden="true">✓</i><span><span data-l="en"><b>Lina</b>, the Academy’s virtual tutor, to ask your questions while you study.</span><span data-l="es"><b>Lina</b>, la tutora virtual de la Academia, para resolver tus dudas mientras estudias.</span></span></li>
+        <li><i aria-hidden="true">✓</i><span><span data-l="en"><b>Mentored hands-on practice</b>, live online or in person in Charlotte, NC.</span><span data-l="es"><b>Práctica real con asesoramiento</b>, virtual en vivo o presencial en Charlotte, NC.</span></span></li>
+        <li><i aria-hidden="true">✓</i><span><span data-l="en"><b>Official certificate in English</b>, verifiable with a QR code.</span><span data-l="es"><b>Certificado oficial en inglés</b>, verificable con código QR.</span></span></li>
+        <li><i aria-hidden="true">✓</i><span><span data-l="en"><b>Works in your browser</b> on phone, tablet or computer, with nothing to install.</span><span data-l="es"><b>Funciona en el navegador</b> de tu celular, tableta o computadora, sin instalar nada.</span></span></li>
+      </ul>
+      <div class="how">
+        <h3><span data-l="en">Request your enrollment</span><span data-l="es">Solicita tu inscripción</span></h3>
+        <ol>
+          <li><span data-l="en">Try the free sample lesson above.</span><span data-l="es">Prueba arriba la lección de muestra gratis.</span></li>
+          <li><span data-l="en">Write to us on WhatsApp or at <a href="mailto:cursos@elaprendizelectrico.com" style="color:#facc15">cursos@elaprendizelectrico.com</a> to ask about enrollment.</span><span data-l="es">Escríbenos por WhatsApp o a <a href="mailto:cursos@elaprendizelectrico.com" style="color:#facc15">cursos@elaprendizelectrico.com</a> para consultar la inscripción.</span></li>
+          <li><span data-l="en">We send you your access details to enter the Academy.</span><span data-l="es">Te enviamos tus datos de acceso para entrar a la Academia.</span></li>
+        </ol>
+        <div class="btns">
+          <a class="btn pri" href="https://wa.me/17042740016?text=Hola%2C%20quiero%20informaci%C3%B3n%20para%20inscribirme%20en%20la%20Academia%20EAE" target="_blank" rel="noopener">💬 <span data-l="en">Ask about enrollment on WhatsApp</span><span data-l="es">Consultar inscripción por WhatsApp</span></a>
+          <a class="btn sec" href="https://academia.elaprendizelectrico.com/"><span data-l="en">I already have access: enter</span><span data-l="es">Ya tengo acceso: entrar</span></a>
+        </div>
+        <small><span data-l="en">Jesús Moreno · Charlotte, North Carolina · hola@elaprendizelectrico.com</span><span data-l="es">Jesús Moreno · Charlotte, Carolina del Norte · hola@elaprendizelectrico.com</span></small>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -418,10 +631,10 @@ footer .fc span{color:#cbd5e1}
   var META={
     en:{title:'El Aprendiz Eléctrico Academy — EAE',desc:"Learn the electrician trade in Spanish: real electrical work, NEC fundamentals and EMT conduit bending. 9 practical modules, 15 guided videos, an EMT bending simulator and an official certificate verifiable by QR code.",
         alt:'EAE Academy logo, El Aprendiz Eléctrico, over a data center with bent EMT conduit',
-        nav:'Sections',legal:'Legal and verification',social:'Social media, coming soon',contact:'Direct contact with the instructor'},
+        nav:'Sections',legal:'Legal and verification',contact:'Direct contact with the instructor'},
     es:{title:'El Aprendiz Eléctrico Academy — EAE',desc:"Aprende el oficio de electricista en español: trabajo eléctrico real, fundamentos del NEC y doblado de conduit EMT. 9 módulos prácticos, 15 videos guiados, simulador de doblado EMT y certificado oficial verificable con QR.",
         alt:'Logo de la Academia EAE, El Aprendiz Eléctrico, sobre un data center con tubería EMT doblada',
-        nav:'Secciones',legal:'Legales y verificación',social:'Redes sociales, próximamente',contact:'Contacto directo del instructor'}
+        nav:'Secciones',legal:'Legales y verificación',contact:'Contacto directo del instructor'}
   };
   function apply(l,save){
     if(l!=='es')l='en';
@@ -443,6 +656,73 @@ footer .fc span{color:#cbd5e1}
   apply(document.documentElement.lang,false);
   document.querySelectorAll('.langsw button').forEach(function(b){b.addEventListener('click',function(){apply(b.dataset.setlang,true)})});
   window.addEventListener('storage',function(e){if(e.key==='eae_lang'&&e.newValue)apply(e.newValue,false)});
+})();
+</script>
+<script>
+(function(){
+  var root=document.getElementById('mlesson'); if(!root) return;
+  var MT={'10':[6,1/16],'22.5':[2.6,3/16],'30':[2,1/4],'45':[1.4,3/8],'60':[1.2,1/2]};
+  var ang='30';
+  var h=document.getElementById('mlh'), r=document.getElementById('mlr');
+  function lang(){return document.documentElement.lang==='es'?'es':'en'}
+  function fr(x){
+    var neg=x<0; x=Math.abs(x); var w=Math.floor(x+1e-9); var n=Math.round((x-w)*16); if(n===16){w++;n=0}
+    var s='';
+    if(n){var d=16; while(n%2===0){n/=2;d/=2} s=n+'/'+d+'″'}
+    if(w||!n) s=(w?(w+(n?' ':'')):'')+s+(n?'':'″'); if(!w&&!n) s='0″';
+    return (neg?'−':'')+s;
+  }
+  function dec(x){var v=Math.round(x*100)/100; return String(v)}
+  function calc(){
+    var v=parseFloat(String(h.value).replace(',','.'));
+    if(!isFinite(v)||v<=0){return}
+    if(v>24)v=24;
+    var m=MT[ang], d=v*m[0], s=v*m[1];
+    document.getElementById('mld').textContent=fr(d);
+    document.getElementById('mls').textContent=fr(s);
+    var es=lang()==='es';
+    document.getElementById('mldf').textContent=(es?'altura ':'height ')+fr(v)+' × '+dec(m[0]);
+    document.getElementById('mlsf').textContent=(es?'altura ':'height ')+fr(v)+' × '+fr(m[1]).replace('″','″');
+    document.getElementById('mlfigd').textContent=fr(d);
+    document.getElementById('mlfigh').textContent=fr(v);
+    document.getElementById('mlfiga1').textContent=ang+'°';
+    document.getElementById('mlfiga2').textContent=ang+'°';
+  }
+  h.addEventListener('input',function(){var v=parseFloat(h.value); if(isFinite(v)&&v>0){r.value=Math.min(12,v)} calc()});
+  r.addEventListener('input',function(){h.value=r.value; calc()});
+  root.querySelectorAll('#mlangs button').forEach(function(b){b.addEventListener('click',function(){
+    ang=b.dataset.a; root.querySelectorAll('#mlangs button').forEach(function(o){o.setAttribute('aria-pressed',o===b?'true':'false')}); calc();
+  })});
+  var FB=[
+    {ok:{en:'Correct! Distance between marks = height × 2 = 6″ × 2 = 12″.',es:'¡Correcto! Distancia entre marcas = altura × 2 = 6″ × 2 = 12″.'},
+     no:{en:'Not quite. At 30° the multiplier is 2: 6″ × 2 = 12″ between marks.',es:'Casi. A 30° el multiplicador es 2: 6″ × 2 = 12″ entre marcas.'}},
+    {ok:{en:'Correct! Shrink = 6″ × 1/4″ = 1 1/2″. Add it to the mark next to the obstacle.',es:'¡Correcto! Encogimiento = 6″ × 1/4″ = 1 1/2″. Se suma a la marca que queda junto al obstáculo.'},
+     no:{en:'Not quite. At 30° the shrink is 1/4″ per inch of height: 6 × 1/4″ = 1 1/2″.',es:'Casi. A 30° el encogimiento es 1/4″ por pulgada de altura: 6 × 1/4″ = 1 1/2″.'}}
+  ];
+  var res=[null,null];
+  function score(){
+    var done=res.filter(function(x){return x!==null}).length, ok=res.filter(function(x){return x===true}).length;
+    var el=document.getElementById('mlscore');
+    if(done<2){el.textContent='';return}
+    el.innerHTML=lang()==='es'?('Resultado: '+ok+' de 2 correctas.'+(ok===2?' ¡Muy bien! Sigue practicando en la Academia EAE.':' Revisa la explicación y vuelve a intentarlo en la calculadora.')):('Result: '+ok+' of 2 correct.'+(ok===2?' Great job! Keep practicing in EAE Academy.':' Review the explanation and try it again with the calculator.'));
+  }
+  root.querySelectorAll('.q').forEach(function(q){
+    var qi=+q.dataset.q, ans=+q.dataset.ans, fb=q.querySelector('.fb');
+    q.querySelectorAll('.opts button').forEach(function(b){b.addEventListener('click',function(){
+      var good=+b.dataset.i===ans; res[qi]=good; q.dataset.good=good?'1':'0';
+      q.querySelectorAll('.opts button').forEach(function(o){o.disabled=true; o.classList.remove('ok','no'); if(+o.dataset.i===ans)o.classList.add('ok')});
+      if(!good)b.classList.add('no');
+      fb.className='fb show '+(good?'ok':'no'); fb.textContent=(good?FB[qi].ok:FB[qi].no)[lang()];
+      score();
+    })});
+  });
+  // Al cambiar de idioma, actualiza textos dinámicos
+  document.querySelectorAll('.langsw button').forEach(function(b){b.addEventListener('click',function(){setTimeout(function(){
+    calc();
+    root.querySelectorAll('.q').forEach(function(q){ if(q.dataset.good){var qi=+q.dataset.q, good=q.dataset.good==='1'; q.querySelector('.fb').textContent=(good?FB[qi].ok:FB[qi].no)[lang()]} });
+    score();
+  },0)})});
+  calc();
 })();
 </script>
 </body>
