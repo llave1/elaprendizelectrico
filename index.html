@@ -130,6 +130,9 @@ header.top .bae{font-weight:700;color:#facc15;font-size:13px;white-space:nowrap}
 .ruta ol{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:8px;counter-reset:m}
 .ruta li{counter-increment:m;display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-weight:700;font-size:15px}
 .ruta li::before{content:counter(m);flex:none;width:30px;height:30px;border-radius:8px;display:grid;place-items:center;background:var(--nav);color:var(--y);font:800 14px Montserrat,sans-serif}
+.sylcta{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 16px;margin-top:18px;padding:14px 16px;border:1px solid var(--line);border-left:5px solid var(--y);border-radius:12px;background:var(--card)}
+.sylcta .btn{max-width:100%;text-align:center}
+.sylcta small{color:var(--mut);font-size:13px}
 .ruta li small{display:block;font-weight:400;color:var(--mut);font-size:13px}
 
 /* Accesos rápidos */
@@ -279,6 +282,11 @@ footer .fc span{color:#cbd5e1}
         <li><span><span data-l="en">Final exam</span><span data-l="es">Examen final</span><small><span data-l="en">30 questions and a badge</span><span data-l="es">30 preguntas e insignia</span></small></span></li>
         <li><span><span data-l="en">Certificate</span><span data-l="es">Certificado</span><small><span data-l="en">After your guided hands-on practice</span><span data-l="es">Tras tu práctica con asesoramiento</span></small></span></li>
       </ol>
+      <div class="sylcta">
+        <a class="btn pri" data-l="en" href="EAE-Official-Syllabus-EN.pdf" download>📄 Download Official Syllabus (PDF)</a>
+        <a class="btn pri" data-l="es" href="EAE-Temario-Oficial-ES.pdf" download>📄 Descargar Temario Oficial (PDF)</a>
+        <small><span data-l="en">All 9 modules and their lessons, US Letter PDF.</span><span data-l="es">Los 9 módulos y sus lecciones, PDF tamaño carta.</span></small>
+      </div>
     </div>
   </div>
 </section>
